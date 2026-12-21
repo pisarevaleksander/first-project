@@ -1,25 +1,25 @@
-# Пять букв
+# Five Letters
 
-**Русский** · [English](README.en.md)
+**English** · [Русский](README.ru.md)
 
-[Открыть приложение](https://bukvy-five-ap812.alex-lagom.chatgpt.site)
+[Open the app](https://bukvy-five-ap812.alex-lagom.chatgpt.site)
 
-Помощник для игры «5 букв» Т-Банка. Все вычисления выполняются в браузере. История партии сохраняется в localStorage.
+Five Letters helps you choose your next guess in T-Bank’s Russian word game «5 букв». The interface and guesses are in Russian. All calculations run in your browser, and the app saves your current game in `localStorage`.
 
-## Запуск
+## Run locally
 
-Откройте index.html в браузере. Сборка, сервер, API и установка зависимостей не нужны.
+Download [index.html](index.html) and open it in a browser. No build step, server, API key, or dependency installation is required.
 
-## Как играть
+## How to play
 
-1. Выберите КОРАН или НОРКА либо введите своё слово.
-2. Нажимайте на буквы, пока цвета не совпадут с игрой. Серый означает отсутствие буквы или лишнюю копию, белый означает другую позицию, жёлтый означает точное совпадение.
-3. Нажмите «Подобрать следующий ход». Если игра отклоняет подсказку, нажмите «Игра не принимает слово».
+1. Start with КОРАН or НОРКА, or enter your own five-letter Russian word. Play the same word in T-Bank.
+2. Tap each letter in the app until its color matches the game. Gray means the letter is absent or you guessed an extra copy. White means the letter belongs elsewhere. Yellow means the letter is in the correct position.
+3. Tap **Подобрать следующий ход** (Suggest next guess). If T-Bank rejects a suggestion, tap **Игра не принимает слово** (Game rejects this word).
 
-Алгоритм проверяет все предыдущие раскраски. Иногда он предлагает проверочное слово, которое помогает различить варианты, хотя само не может быть ответом.
+The solver checks every possible answer against all previous color patterns. Sometimes it suggests a word that cannot be the answer. This lets you test several letters at once and narrow down the remaining options.
 
-## Данные
+## Data
 
-- Встроенный список из 4 031 слова и 5 резервных ответов основан на [OpenCorpora](https://opencorpora.org/). Отобраны существительные, Ё заменена на Е, список дополнен вручную. Список распространяется по [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
-- Для расчёта весов использованы частотные группы [wordfreq](https://github.com/rspeer/wordfreq) по [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) и [архив ответов](https://hi-tech.mail.ru/news/125590-otvety-na-igru-5-bukv-ot-tinkoff-na-segodnya/) за 2025 год.
-- Это независимый проект. Встроенный список может отличаться от словаря игры.
+- The dictionary contains 4,031 main entries and 5 backup answers. It is based on [OpenCorpora](https://opencorpora.org/), filtered for nouns, with Ё normalized to Е and additional entries added by hand. The list is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- Word weights use frequency bands from [wordfreq](https://github.com/rspeer/wordfreq) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) and the [2025 answer archive](https://hi-tech.mail.ru/news/125590-otvety-na-igru-5-bukv-ot-tinkoff-na-segodnya/).
+- This is an independent project. The built-in dictionary may differ from T-Bank’s word list.
